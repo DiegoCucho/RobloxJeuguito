@@ -1,0 +1,21 @@
+{
+  "name": "SimuladorEnsamblajePC",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Config": { "$path": "src/shared/Config.lua" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "GameServer": { "$path": "src/server/GameServer.server.lua" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "GameClient": { "$path": "src/client/GameClient.client.lua" }
+      }
+    }
+  }
+}
